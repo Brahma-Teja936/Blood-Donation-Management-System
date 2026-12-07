@@ -291,7 +291,7 @@ This project is licensed under the **MIT License**.
 - GitHub: https://github.com/Brahma-Teja936
 
 **Sri Lokesh**
-- GitHub: https://github.com/Brahma-Teja936
+- GitHub: https://github.com/srilokeshyelisetty
 --- 
 ## 🌟 Show Your Support
 
